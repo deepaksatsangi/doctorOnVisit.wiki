@@ -1,10 +1,37 @@
-User should be able to download the app from the app store and search for nearby doctors and book an appointment with the doctor.
+Users should be able to download the app from the app store, search for nearby doctors, and book an appointment with the doctor.
 
 
-API:
+API: 
+PUT `/user/register`. It creates the user in the system, generates the user id, and returns the user id after the successful creation of the user.
+* Input: userToken, firstName, lastName, emailAddress, contactPhoneNumber, login system
+* Output: success - true or false, userId
 
-URL: 
+POST `api/user/register`. It allows user to modify user information such as email address, phone number etc.
 
-Input parameters:
+* Input: userToken, firstName, lastName, emailAddress, contactPhoneNumber, timestamp
+* Output: success - true or false, userId
 
-Output parameters:
+GET `api/user`. The returns user's profile information; it will be used for the "view profile" feature on the app
+
+* Input query string parameter: userId
+* Output: all user info from the database
+
+POST `api/services`. This will return all allowable services in the area where the customer lives so the customer's location information will be required.
+
+* Input: userId, location. Location will be a complex object having few other fields
+* Output: Services - this will be a complex object having all fields of services in the area
+
+POST `api/user/service/book`. this will allow user to book a service i.e. doctor visits or doctor online call or medicine delivery etc.
+
+* INPUT: userId, serviceType, timestamp, requestedDate, requestedTime, providerId (optional)
+* OUTPUT: orderId, providerId
+
+GET `api/provider?providerId=<>`.  Returns the provider info from the database. Provide is nothing but doctors or medical professionals
+
+POST `api/providers`. Returns all service providers
+* INPUT: location and serviceType
+* OUTPUT: providers. It would be a complex object having all providers in an array
+
+
+ 
+
