@@ -32,6 +32,10 @@ PUT `api/user/service/book`. Allows the user to modify the request
 
 DELETE `api/user/service/book`. Allows the user to cancel the request
 
+POST `api/user/service/provider/accept`. Allows user to accept or reject the service provider
+
+POST `api/user/service/provider/feedback`. Allows user to provide feedback to the service provider
+
 POST `api/user/service/book/confirm`. Confirms the booking through OTP
 
 ## Provider
@@ -49,6 +53,9 @@ POST `api/providers`. Returns all service providers
 * OUTPUT: providers. It would be a complex object having all providers in an array
 
 GET `api/provider/status`. Provides status of the provider - i.e. where is he now, accepted/rejected, etc.
+
+POST `api/provider/accept`. Accepts or Reject a service request from the customer (in our case from the user)
+
 
 ## Location
 POST `api/location/services`. This will return all allowable services in the area where the customer lives so the customer's location information will be required.
