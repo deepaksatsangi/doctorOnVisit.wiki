@@ -20,6 +20,8 @@ GET `api/user`. The returns user's profile information; it will be used for the 
 
 DELETE `api/user`. User deletion from the system
 
+### User Services
+
 POST `api/user/service`. see all booked services current or in the past
 
 POST `api/user/service/book`. this will allow the user to book a service i.e. doctor visits or doctor online call or medicine delivery etc.
