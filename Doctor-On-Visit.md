@@ -2,11 +2,11 @@ Users should be able to download the app from the app store, search for nearby d
 
 
 API: 
-PUT `/user/register`. It creates the user in the system, generates the user id, and returns the user id after the successful creation of the user.
+PUT `api/user`. It creates the user in the system, generates the user id, and returns the user id after the successful creation of the user.
 * Input: userToken, firstName, lastName, emailAddress, contactPhoneNumber, login system
 * Output: success - true or false, userId
 
-POST `api/user/register`. It allows user to modify user information such as email address, phone number etc.
+POST `api/user`. It allows user to modify user information such as email address, phone number etc.
 
 * Input: userToken, firstName, lastName, emailAddress, contactPhoneNumber, timestamp
 * Output: success - true or false, userId
