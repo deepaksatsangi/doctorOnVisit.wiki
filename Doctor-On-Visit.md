@@ -1,6 +1,6 @@
 Users should be able to download the app from the app store, search for nearby doctors, and book an appointment with the doctor.
 
-Application MVP (Most Valuable Product) is the functionality of the application.
+Application MVP (Most Valuable Product) features of the application.
 
 1. The user should be able to view all types of services available in his/her area.
 1. The user should be able to view all service providers of the selected service.
