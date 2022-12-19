@@ -8,7 +8,7 @@ PUT `api/user`. It creates the user in the system, generates the user id, and re
 * Input: userToken, firstName, lastName, emailAddress, contactPhoneNumber, login system
 * Output: success - true or false, userId
 
-POST `api/user`. It allows user to modify user information such as email address, phone number etc.
+POST `api/user`. It allows users to modify user information such as email address, phone number, etc.
 
 * Input: userToken, firstName, lastName, emailAddress, contactPhoneNumber, timestamp
 * Output: success - true or false, userId
@@ -42,13 +42,13 @@ PUT `api/provider`. Modify a provider info
 
 DELETE `api/provider`. Delete the provider
 
-GET `api/provider?providerId=<>`.  Returns the provider info from the database. Provide is nothing but doctors or medical professionals
+GET `api/provider?providerId=<>`.  Returns the provider info from the database. Provide nothing but doctors or medical professionals
 
 POST `api/providers`. Returns all service providers
 * INPUT: location and serviceType
 * OUTPUT: providers. It would be a complex object having all providers in an array
 
-GET `api/provider/status`. Provides status of the provider - i.e. where is he now, accepted/rejected etc.
+GET `api/provider/status`. Provides status of the provider - i.e. where is he now, accepted/rejected, etc.
 
 ## Location
 POST `api/location/services`. This will return all allowable services in the area where the customer lives so the customer's location information will be required.
