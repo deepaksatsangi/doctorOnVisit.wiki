@@ -16,7 +16,7 @@ GET `api/user`. The returns user's profile information; it will be used for the 
 * Input query string parameter: userId
 * Output: all user info from the database
 
-POST `api/services`. This will return all allowable services in the area where the customer lives so the customer's location information will be required.
+POST `api/location/services`. This will return all allowable services in the area where the customer lives so the customer's location information will be required.
 
 * Input: userId, location. Location will be a complex object having few other fields
 * Output: Services - this will be a complex object having all fields of services in the area
@@ -26,8 +26,9 @@ POST `api/user/service/book`. this will allow user to book a service i.e. doctor
 * INPUT: userId, serviceType, timestamp, requestedDate, requestedTime, providerId (optional)
 * OUTPUT: orderId, providerId
 
+POST `api/provider`. Add a provider
+PUT `api/provider`. Modify a provider info
 GET `api/provider?providerId=<>`.  Returns the provider info from the database. Provide is nothing but doctors or medical professionals
-
 POST `api/providers`. Returns all service providers
 * INPUT: location and serviceType
 * OUTPUT: providers. It would be a complex object having all providers in an array
