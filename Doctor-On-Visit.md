@@ -20,6 +20,8 @@ GET `api/user`. The returns user's profile information; it will be used for the 
 
 DELETE `api/user`. User deletion from the system
 
+POST api/user/confirm. Confirms user registration through OTP
+
 POST `api/user/service`. see all booked services current or in the past
 
 POST `api/user/service/book`. this will allow the user to book a service i.e. doctor visits or doctor online call or medicine delivery etc.
@@ -29,6 +31,8 @@ POST `api/user/service/book`. this will allow the user to book a service i.e. do
 PUT `api/user/service/book`. Allows the user to modify the request
 
 DELETE `api/user/service/book`. Allows the user to cancel the request
+
+POST `api/user/service/book/confirm`. Confirms the booking through OTP
 
 ## Provider
 
