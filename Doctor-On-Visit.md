@@ -1,5 +1,36 @@
 Users should be able to download the app from the app store, search for nearby doctors, and book an appointment with the doctor.
 
+The functionality of the application.
+
+1. The user should be able to view all types of services available in his/her area.
+1. The user should be able to view all service providers of the selected service.
+1. The user should be allowed to select a service sub-type within the selected service. For example, the service is a Doctor Call, and the Sub-service type is: a phone call or video call or chat with a doctor, or asking a doctor to visit the home.
+1. The user must be asked to log in or ask to register before requesting for booking. After successful login and registration user must return back to the same place where he was for booking.
+1. The user should be able to book a service provider for service for the given date and time or current time.
+1. The user should be able to modify or cancel the service booked, and the service which open (not closed).
+1. The user should be able to see where the service provider is: i.e. if the request subtype is "visit home" then the user should be able to track the service provider and see ETA.
+1. Ask the user to provide feedback about the service provider.
+1. The system must identify near-to-user service providers if the service type is "visit home" and send a notification to the service provider to accept the booking.
+1. The provider should be able to see the notification on Provider's App and that someone in the service call is waiting.
+1. The service provider should be able to accept the service call and confirm his ETA.
+1. The user must have the option to see the assigned service provider, who accepted the service
+1. The user must be able to cancel the assigned service provider.
+1. The user must have the option to choose additional services after the close of one existing service - i.e. selecting prescription delivery at home or asking for additional related services.
+1. The user should be able to view all types of services available in his/her area.
+1. The user should be able to view all service providers of the selected service.
+1. The user should be allowed to select a service sub-type within the selected service. For example, the service is a Doctor Call, and the Sub-service type is: a phone call or video call or chat with a doctor, or asking a doctor to visit the home.
+1. The user must be asked to log in or ask to register before requesting for booking. After successful login and registration user must return back to the same place where he was for booking.
+1. The user should be able to book a service provider for service for the given date and time or current time.
+1. The user should be able to modify or cancel the service booked, and the service which open (not closed).
+1. The user should be able to see where the service provider is: i.e. if the request subtype is "visit home" then the user should be able to track the service provider and see ETA.
+1. Ask the user to provide feedback about the service provider.
+1. The system must identify near-to-user service providers if the service type is "visit home" and send a notification to the service provider to accept the booking.
+1. The provider should be able to see the notification on Provider's App and that someone in the service call is waiting.
+1. The service provider should be able to accept the service call and confirm his ETA.
+1. The user must have the option to see the assigned service provider, who accepted the service
+1. The user must be able to cancel the assigned service provider.
+1. The user must have the option to choose additional services after the close of one existing service - i.e. selecting prescription delivery at home or asking for additional related services.
+
 
 # APIs 
 
