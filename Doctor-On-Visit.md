@@ -27,8 +27,11 @@ POST `api/user/service/book`. this will allow user to book a service i.e. doctor
 * OUTPUT: orderId, providerId
 
 POST `api/provider`. Add a provider
+
 PUT `api/provider`. Modify a provider info
+
 GET `api/provider?providerId=<>`.  Returns the provider info from the database. Provide is nothing but doctors or medical professionals
+
 POST `api/providers`. Returns all service providers
 * INPUT: location and serviceType
 * OUTPUT: providers. It would be a complex object having all providers in an array
