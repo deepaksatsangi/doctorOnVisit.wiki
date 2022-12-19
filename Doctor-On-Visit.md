@@ -1,7 +1,7 @@
 Users should be able to download the app from the app store, search for nearby doctors, and book an appointment with the doctor.
 
 
-API: 
+# APIs 
 
 ## User
 PUT `api/user`. It creates the user in the system, generates the user id, and returns the user id after the successful creation of the user.
