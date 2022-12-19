@@ -2,6 +2,8 @@ Users should be able to download the app from the app store, search for nearby d
 
 
 API: 
+
+## User
 PUT `api/user`. It creates the user in the system, generates the user id, and returns the user id after the successful creation of the user.
 * Input: userToken, firstName, lastName, emailAddress, contactPhoneNumber, login system
 * Output: success - true or false, userId
@@ -18,12 +20,17 @@ GET `api/user`. The returns user's profile information; it will be used for the 
 
 DELETE `api/user`. User deletion from the system
 
-POST `api/location/services`. This will return all allowable services in the area where the customer lives so the customer's location information will be required.
+POST `api/user/service`. see all booked services current or in the past
 
-* Input: userId, location. Location will be a complex object having few other fields
-* Output: Services - this will be a complex object having all fields of services in the area
+POST `api/user/service/book`. this will allow the user to book a service i.e. doctor visits or doctor online call or medicine delivery etc.
+* INPUT: userId, serviceType, timestamp, requestedDate, requestedTime, providerId (optional)
+* OUTPUT: orderId, providerId
 
+PUT `api/user/service/book`. Allows the user to modify the request
 
+DELETE `api/user/service/book`. Allows the user to cancel the request
+
+## Provider
 
 POST `api/provider`. Add a provider
 
@@ -39,13 +46,11 @@ POST `api/providers`. Returns all service providers
 
 GET `api/provider/status`. Provides status of the provider - i.e. where is he now, accepted/rejected etc.
 
-POST `api/user/service`. see all booked services current or in the past
+## Location
+POST `api/location/services`. This will return all allowable services in the area where the customer lives so the customer's location information will be required.
 
-POST `api/user/service/book`. this will allow the user to book a service i.e. doctor visits or doctor online call or medicine delivery etc.
-* INPUT: userId, serviceType, timestamp, requestedDate, requestedTime, providerId (optional)
-* OUTPUT: orderId, providerId
+* Input: userId, location. Location will be a complex object having few other fields
+* Output: Services - this will be a complex object having all fields of services in the area
 
-PUT `api/user/service/book`. Allows the user to modify the request
 
-DELETE `api/user/service/book`. Allows user to cancel the requet
 
