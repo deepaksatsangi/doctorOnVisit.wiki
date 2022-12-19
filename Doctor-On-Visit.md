@@ -28,7 +28,9 @@ POST `api/location/services`. This will return all allowable services in the are
 POST `api/provider`. Add a provider
 
 PUT `api/provider`. Modify a provider info
+
 DELETE `api/provider`. Delete the provider
+
 GET `api/provider?providerId=<>`.  Returns the provider info from the database. Provide is nothing but doctors or medical professionals
 
 POST `api/providers`. Returns all service providers
@@ -38,10 +40,12 @@ POST `api/providers`. Returns all service providers
 GET `api/provider/status`. Provides status of the provider - i.e. where is he now, accepted/rejected etc.
 
 POST `api/user/service`. see all booked services current or in the past
+
 POST `api/user/service/book`. this will allow the user to book a service i.e. doctor visits or doctor online call or medicine delivery etc.
 * INPUT: userId, serviceType, timestamp, requestedDate, requestedTime, providerId (optional)
 * OUTPUT: orderId, providerId
 
 PUT `api/user/service/book`. Allows the user to modify the request
+
 DELETE `api/user/service/book`. Allows user to cancel the requet
 
