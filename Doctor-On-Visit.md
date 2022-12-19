@@ -21,10 +21,7 @@ POST `api/location/services`. This will return all allowable services in the are
 * Input: userId, location. Location will be a complex object having few other fields
 * Output: Services - this will be a complex object having all fields of services in the area
 
-POST `api/user/service/book`. this will allow user to book a service i.e. doctor visits or doctor online call or medicine delivery etc.
 
-* INPUT: userId, serviceType, timestamp, requestedDate, requestedTime, providerId (optional)
-* OUTPUT: orderId, providerId
 
 POST `api/provider`. Add a provider
 
@@ -36,6 +33,12 @@ POST `api/providers`. Returns all service providers
 * INPUT: location and serviceType
 * OUTPUT: providers. It would be a complex object having all providers in an array
 
+GET `api/provider/status`. Provides status of the provider - i.e. where is he now, accepted/rejected etc.
 
- 
+POST `api/user/service` . see all booked services current or in the past
+POST `api/user/service/book`. this will allow user to book a service i.e. doctor visits or doctor online call or medicine delivery etc.
+* INPUT: userId, serviceType, timestamp, requestedDate, requestedTime, providerId (optional)
+* OUTPUT: orderId, providerId
+
+PUT api/user/service/book. Allows user to modify or cancel the request
 
