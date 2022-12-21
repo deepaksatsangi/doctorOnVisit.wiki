@@ -1,15 +1,13 @@
 Users should be able to download the app from the app store, search for nearby doctors, and book an appointment with the doctor.
 
 # Application MVP (Most Valuable Product) features
-
-1. The user should be able to view all types of services available in his/her area.
-1. The user should be able to view all service providers of the selected service.
+1. The user should be able to see and choose the category of the health issue. These categories are pre-defined in the system
 1. The user should be allowed to select a service sub-type within the selected service. For example, the service is a Doctor Call, and the Sub-service type is a "Phone Call with a doctor, "Video call with a doctor", "Chat with a doctor", or "Doctor visit home".
-1. The user should be able to view all types of services available in his/her area.
 1. The user should be able to view all service providers of the selected service.
-1. The user should be allowed to select a service sub-type within the selected service. For example, the service is a Doctor Call, and the Sub-service type is: a phone call or video call or chat with a doctor, or asking a doctor to visit the home.
 
-1. The system must identify near-to-user service providers if the service type is "Visit Home" and send a notification to the service provider to accept the booking.
+1. The user should be able to view all other types of services available in his/her area.
+
+1. If the service type is "Visit Home", the system must identify service providers based on location. The system must send a notification to the service providers in the area to accept the booking.
 1. The user should be able to select a service provider for the future date and time or current time.
 1. The user must be asked to log in or ask to register before requesting for booking. After successful login and registration user must return back to the same place where he was for booking.
 1. The user must be asked to add payment information before requesting for booking - i.e. Paytm, etc.
